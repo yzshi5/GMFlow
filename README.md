@@ -1,5 +1,9 @@
-# Large-Scale 3D Ground-Motion Synthesis with Physics-Inspired Latent Operator Flow Matching
-### [GMFlow Paper](https://arxiv.org/abs/2603.17403)
+# Scalable Physics-Inspired Generative Modeling of Regional Earthquake Wavefields
+### [GMFlow Paper](https://arxiv.org/abs/2603.17403) 
+
+## 📢 News
+- **[Dec 2026]** 🎉 GMFlow has been accepted for publication in [**Communications Earth & Environment**](https://www.nature.com/commsenv/) (Nature Portfolio)
+  
 ## Simulation pipeline
 ![image](fig/data.PNG)
 
