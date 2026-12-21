@@ -62,10 +62,12 @@ one Mw7 scenario
 If you find this repository useful for your research, please consider citing our work
 
 ```bibtex
-@article{shi_large-scale_2026,
-	title = {Large-{Scale} {3D} {Ground}-{Motion} {Synthesis} with {Physics}-{Inspired} {Latent} {Operator} {Flow} {Matching}},
-	author = {Shi, Yaozhong and Lavrentiadis, Grigorios and Tsalouchidis, Konstantinos and Ross, Zachary E. and McCallen, David and Zou, Caifeng and Azizzadenesheli, Kamyar and Asimaki, Domniki},
-    journal= {arXiv:2603.17403 [cs]},
-    year={2026}
+@misc{shi2026scalable,
+      title={Scalable Physics-Inspired Generative Modeling of Regional Earthquake Wavefields}, 
+      author={Yaozhong Shi and Grigorios Lavrentiadis and Konstantinos Tsalouchidis and Zachary E. Ross and David McCallen and Caifeng Zou and Kamyar Azizzadenesheli and Domniki Asimaki},
+      year={2026},
+      eprint={2603.17403},
+      archivePrefix={arXiv},
+      primaryClass={cs.LG},
+      url={https://arxiv.org/abs/2603.17403}, 
 }
-
