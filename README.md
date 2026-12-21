@@ -63,7 +63,7 @@ If you find this repository useful for your research, please consider citing our
 
 ```bibtex
 @misc{shi2026scalable,
-      title={Scalable Physics-Inspired Generative Modeling of Regional Earthquake Wavefields}, 
+      title={Scalable Physics-Inspired Generative Modeling of Regional Earthquake Wavefields},      
       author={Yaozhong Shi and Grigorios Lavrentiadis and Konstantinos Tsalouchidis and Zachary E. Ross and David McCallen and Caifeng Zou and Kamyar Azizzadenesheli and Domniki Asimaki},
       year={2026},
       eprint={2603.17403},
@@ -71,3 +71,4 @@ If you find this repository useful for your research, please consider citing our
       primaryClass={cs.LG},
       url={https://arxiv.org/abs/2603.17403}, 
 }
+```
